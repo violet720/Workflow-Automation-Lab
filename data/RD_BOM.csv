@@ -1,0 +1,5 @@
+part_id,name,quantity,revision
+MB-001,主機板,1,A02
+CPU-001,處理器,2,A01
+RAM-001,記憶體,8,A01
+PSU-001,電源供應器,2,B02
